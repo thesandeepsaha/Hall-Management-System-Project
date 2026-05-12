@@ -34,9 +34,6 @@ void titleScreen()
     printf("==============================\n");
     printf("Developed By:\n");
     printf("1. Sandeep Saha(251-15-075)\n");
-    printf("2. Ahonaf Jakir(251-15-647)\n");
-    printf("3. Sajidur Rahman(251-15-795)\n");
-    printf("4. Hridoy Islam(251-15-072)\n");
     printf("==============================\n");
 }
 int adminLogin()
